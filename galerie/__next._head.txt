@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[81942,["/propozice-inelsev-next/_next/static/chunks/10eo-cftv0h_n.js","/propozice-inelsev-next/_next/static/chunks/12p-n.ouwirhg.js"],"ViewportBoundary"]
+3:I[81942,["/propozice-inelsev-next/_next/static/chunks/10eo-cftv0h_n.js","/propozice-inelsev-next/_next/static/chunks/12p-n.ouwirhg.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+5:I[13031,["/propozice-inelsev-next/_next/static/chunks/10eo-cftv0h_n.js","/propozice-inelsev-next/_next/static/chunks/12p-n.ouwirhg.js"],"IconMark"]
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"INELSEV Servis s.r.o. — Údržba elektro, MaR a fotovoltaiky"}],["$","meta","1",{"name":"description","content":"Více než 50 let tradice v elektro-údržbě. Měření a regulace, fotovoltaika, technické služby pro průmyslové podniky. Sídlo Litvínov-Záluží."}],["$","link","2",{"rel":"icon","href":"/propozice-inelsev-next/favicon.ico?favicon.0x3dzn~oxb6tn.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L5","3",{}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"aVrfOPxRRXiiyRyrrAO6N"}
